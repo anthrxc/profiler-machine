@@ -50,7 +50,7 @@ opencv-python==4.13.0.92
 opencv-python-headless==4.13.0.92
 packaging==26.0
 pandas==3.0.2
-pillow==12.2.0
+pillow==12.3.0
 playsound==1.2.2 ; sys_platform == 'win32'
 prettytable==3.17.0
 protobuf==7.34.1
